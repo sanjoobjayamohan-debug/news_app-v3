@@ -1,0 +1,6 @@
+{
+  "name": "Short News Deck",
+  "description": "Sports & Entertainment short news deck with WhatsApp Status tag-based stories, poll slides, movie ratings, and long-form story details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
